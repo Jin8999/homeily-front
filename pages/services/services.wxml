@@ -1,0 +1,63 @@
+<view class="container">
+  <view class="header">
+    <text class="title">服务广场</text>
+  </view>
+
+  <view class="tabs">
+    <text class="tab {{activeTab === 'travel' ? 'active' : ''}}" bindtap="switchTab" data-tab="travel">旅游搭子</text>
+    <text class="tab {{activeTab === 'house' ? 'active' : ''}}" bindtap="switchTab" data-tab="house">家政服务</text>
+  </view>
+
+  <view wx:if="{{activeTab === 'travel'}}" class="content">
+    <view class="filters">
+      <text class="filter">全目的地 ▼</text>
+      <text class="filter">近15天 ▼</text>
+      <text class="filter">费用AA ▼</text>
+    </view>
+    <view class="card">
+      <view class="user-info">
+        <view class="avatar-placeholder">👤</view>
+        <view>
+          <text class="username">阿强不吃鱼</text>
+          <text class="time">2小时前发布</text>
+        </view>
+      </view>
+      <view class="cover-placeholder">🏞️</view>
+      <text class="card-title">大理环洱海慢行，求拼车伙伴</text>
+      <text class="card-desc">预算3000左右，主要想摄影撸猫...</text>
+      <view class="card-footer">
+        <view class="avatars">
+          <text class="count">+3</text>
+        </view>
+        <button class="detail-btn">查看详情</button>
+      </view>
+    </view>
+  </view>
+
+  <view wx:else class="content">
+    <view class="categories">
+      <view class="cat-item"><text class="cat-icon">🧹</text><text>日常保洁</text></view>
+      <view class="cat-item"><text class="cat-icon">🧺</text><text>深度洗护</text></view>
+      <view class="cat-item"><text class="cat-icon">👶</text><text>月嫂育儿</text></view>
+      <view class="cat-item"><text class="cat-icon">🔧</text><text>维修安装</text></view>
+    </view>
+    <view wx:for="{{staffList}}" wx:key="id" class="staff-card">
+      <view class="staff-avatar-placeholder">👩</view>
+      <view class="staff-info">
+        <view class="staff-header">
+          <text class="staff-name">{{item.name}}</text>
+          <text class="rating">★ {{item.rating}}</text>
+        </view>
+        <text class="staff-desc">{{item.description}}</text>
+        <view class="staff-footer">
+          <text class="staff-price">¥{{item.price}}/小时</text>
+          <button class="check-btn">查看背景</button>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="fab" bindtap="publishDemand">
+    <text class="fab-icon">+</text>
+  </view>
+</view>

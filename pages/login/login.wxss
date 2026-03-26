@@ -1,0 +1,7 @@
+.container { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 60rpx; }
+.logo { font-size: 120rpx; margin-bottom: 40rpx; }
+.title { font-size: 60rpx; font-weight: bold; color: #fff; margin-bottom: 80rpx; }
+.form { width: 100%; }
+.input { background: #fff; padding: 30rpx; border-radius: 15rpx; margin-bottom: 30rpx; font-size: 28rpx; }
+.btn { background: #fff; color: #667eea; padding: 30rpx; border-radius: 15rpx; font-size: 32rpx; font-weight: bold; margin-bottom: 20rpx; }
+.btn-secondary { background: transparent; color: #fff; border: 2px solid #fff; padding: 28rpx; border-radius: 15rpx; font-size: 32rpx; }

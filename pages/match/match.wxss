@@ -1,0 +1,19 @@
+.container { background: #fff1f6; min-height: 100vh; padding: 30rpx; padding-bottom: 200rpx; }
+.card-area { height: 1100rpx; position: relative; margin-bottom: 40rpx; }
+.card { background: #fff; border-radius: 30rpx; overflow: hidden; box-shadow: 0 20rpx 40rpx rgba(244, 114, 182, 0.2); height: 100%; display: flex; flex-direction: column; }
+.avatar-placeholder { width: 100%; flex: 1; background: linear-gradient(135deg, #fce7f3, #fbcfe8); display: flex; align-items: center; justify-content: center; font-size: 200rpx; }
+.info { padding: 30rpx; }
+.name-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10rpx; }
+.name { font-size: 40rpx; font-weight: bold; }
+.verified { background: #fce7f3; color: #ec4899; padding: 5rpx 15rpx; border-radius: 10rpx; font-size: 20rpx; }
+.location { font-size: 24rpx; color: #9ca3af; }
+.actions { display: flex; justify-content: center; gap: 40rpx; padding: 30rpx 0; }
+.btn { width: 120rpx; height: 120rpx; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 60rpx; box-shadow: 0 10rpx 20rpx rgba(0,0,0,0.1); }
+.skip { background: #f3f4f6; }
+.like { background: #ec4899; color: #fff; }
+.offline-section { background: #fff; padding: 30rpx; border-radius: 30rpx; }
+.offline-info { display: flex; justify-content: space-between; align-items: center; gap: 20rpx; }
+.title { font-size: 28rpx; font-weight: bold; display: block; }
+.desc { font-size: 20rpx; color: #9ca3af; display: block; margin-top: 5rpx; }
+.offline-btn { background: #f3f4f6; color: #6b7280; padding: 20rpx 30rpx; border-radius: 50rpx; font-size: 24rpx; white-space: nowrap; }
+.offline-status { margin-top: 20rpx; background: #d1fae5; color: #10b981; padding: 20rpx; border-radius: 15rpx; font-size: 20rpx; text-align: center; }

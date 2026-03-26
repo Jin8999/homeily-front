@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="vip-card">
+    <view class="avatar-placeholder">👤</view>
+    <view class="info">
+      <text class="status">普通用户</text>
+      <text class="desc">尚未开启尊贵特权</text>
+    </view>
+    <text class="crown">👑</text>
+  </view>
+  <view class="benefits">
+    <text class="section-title">EXCLUSIVE BENEFITS</text>
+    <view class="benefit-grid">
+      <view class="benefit-item"><text class="benefit-icon">💬</text><text class="benefit-name">无限聊天</text><text class="benefit-desc">不限次数畅聊</text></view>
+      <view class="benefit-item"><text class="benefit-icon">🛡️</text><text class="benefit-name">实名尊显</text><text class="benefit-desc">专属皇冠标识</text></view>
+      <view class="benefit-item"><text class="benefit-icon">🏠</text><text class="benefit-name">家政折扣</text><text class="benefit-desc">全场九折券</text></view>
+      <view class="benefit-item"><text class="benefit-icon">👁️</text><text class="benefit-name">谁看过我</text><text class="benefit-desc">查看匹配足迹</text></view>
+    </view>
+  </view>
+  <view class="plans">
+    <text class="section-title">订阅选择</text>
+    <view wx:for="{{plans}}" wx:key="id" class="plan {{selectedPlan === item.id ? 'selected' : ''}}" bindtap="selectPlan" data-id="{{item.id}}">
+      <text wx:if="{{item.is_hot}}" class="hot-tag">最受欢迎 🔥</text>
+      <view class="plan-info"><text class="plan-name">{{item.name}} ({{item.duration_months}}个月)</text><text class="plan-desc">原价 ¥{{item.original_price}}</text></view>
+      <text class="plan-price">¥{{item.price}}</text>
+    </view>
+  </view>
+  <view class="footer">
+    <view><text class="label">应付金额：</text><text class="amount">¥{{currentPrice}}</text></view>
+    <button class="pay-btn" bindtap="pay">立即支付</button>
+  </view>
+</view>

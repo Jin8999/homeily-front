@@ -1,0 +1,64 @@
+<view class="container">
+  <view class="header">
+    <view class="city">
+      <text class="icon">📍</text>
+      <picker mode="selector" range="{{cities}}" bindchange="onCityChange">
+        <text>{{currentCity}}</text>
+      </picker>
+    </view>
+    <view class="icons">
+      <text class="icon">🔍</text>
+      <text class="icon">🔔</text>
+    </view>
+  </view>
+
+  <view class="search">
+    <text class="search-icon">🔍</text>
+    <input placeholder="寻找旅游搭子或家政服务" />
+  </view>
+
+  <view class="banner" bindtap="toVip">
+    <view class="banner-content">
+      <text class="title">超级会员限时抢</text>
+      <text class="desc">立享家政8折与无限聊天</text>
+      <view class="btn">立即查看</view>
+    </view>
+  </view>
+
+  <view class="grid">
+    <view class="item" bindtap="toMatch">
+      <view class="icon-box pink">💕</view>
+      <text>交友匹配</text>
+    </view>
+    <view class="item" bindtap="toServices">
+      <view class="icon-box orange">✈️</view>
+      <text>旅游搭子</text>
+    </view>
+    <view class="item" bindtap="toServices">
+      <view class="icon-box green">🏠</view>
+      <text>家政服务</text>
+    </view>
+    <view class="item" bindtap="toVip">
+      <view class="icon-box yellow">👑</view>
+      <text>会员中心</text>
+    </view>
+  </view>
+
+  <view class="recommend">
+    <view class="header-row">
+      <text class="title">热门推荐</text>
+      <text class="more">更多</text>
+    </view>
+    <view class="card" wx:for="{{list}}" wx:key="id">
+      <view class="img-placeholder">📷</view>
+      <view class="info">
+        <text class="name">{{item.title}}</text>
+        <text class="desc">{{item.desc}}</text>
+        <view class="footer">
+          <text class="price">{{item.price}}</text>
+          <button class="btn">{{item.btnText}}</button>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

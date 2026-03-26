@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="card-area">
+    <view class="card">
+      <view class="avatar-placeholder">👩</view>
+      <view class="info">
+        <view class="name-row">
+          <text class="name">{{currentUser.name}}, {{currentUser.age}}</text>
+          <text class="verified">✓ 实名</text>
+        </view>
+        <text class="location">📍 距离 {{currentUser.distance}} · {{currentUser.status}}</text>
+      </view>
+    </view>
+  </view>
+  <view class="actions">
+    <view class="btn skip" bindtap="skip">✕</view>
+    <view class="btn like" bindtap="like">💬</view>
+  </view>
+  <view class="offline-section">
+    <view class="offline-info">
+      <view>
+        <text class="title">我已找到对象</text>
+        <text class="desc">一键隐藏资料，停止系统匹配</text>
+      </view>
+      <button class="offline-btn" bindtap="toggleOffline">{{isOffline ? '恢复上线' : '申请下线'}}</button>
+    </view>
+    <view wx:if="{{isOffline}}" class="offline-status">已进入"恋爱保护期"，资料已对所有人隐藏</view>
+  </view>
+</view>

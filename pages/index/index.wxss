@@ -1,0 +1,30 @@
+.container { background: #f3f4f6; min-height: 100vh; }
+.header { display: flex; justify-content: space-between; padding: 20rpx 30rpx; background: #fff; }
+.city { display: flex; align-items: center; color: #2563eb; font-weight: bold; }
+.icons { display: flex; gap: 30rpx; }
+.icon { font-size: 40rpx; }
+.search { margin: 30rpx; padding: 20rpx 30rpx; background: #e5e7eb; border-radius: 50rpx; display: flex; align-items: center; }
+.search-icon { margin-right: 20rpx; }
+.banner { margin: 30rpx; padding: 60rpx 40rpx; background: linear-gradient(135deg, #3b82f6, #6366f1); border-radius: 30rpx; color: #fff; }
+.banner .title { font-size: 36rpx; font-weight: bold; display: block; }
+.banner .desc { font-size: 24rpx; opacity: 0.8; display: block; margin-top: 10rpx; }
+.banner .btn { margin-top: 20rpx; background: #fff; color: #2563eb; padding: 10rpx 30rpx; border-radius: 50rpx; font-size: 20rpx; display: inline-block; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30rpx; padding: 30rpx; background: #fff; margin: 30rpx; border-radius: 20rpx; text-align: center; }
+.icon-box { width: 90rpx; height: 90rpx; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10rpx; font-size: 40rpx; }
+.pink { background: #fce7f3; }
+.orange { background: #fed7aa; }
+.green { background: #d1fae5; }
+.yellow { background: #fef3c7; }
+.recommend { padding: 30rpx; }
+.header-row { display: flex; justify-content: space-between; margin-bottom: 20rpx; }
+.header-row .title { font-weight: bold; font-size: 32rpx; }
+.more { color: #2563eb; font-size: 24rpx; }
+.card { display: flex; background: #fff; padding: 20rpx; border-radius: 20rpx; margin-bottom: 20rpx; position: relative; }
+.img { width: 160rpx; height: 160rpx; border-radius: 15rpx; }
+.info { flex: 1; margin-left: 20rpx; display: flex; flex-direction: column; }
+.name { font-weight: bold; font-size: 28rpx; }
+.desc { font-size: 20rpx; color: #9ca3af; margin-top: 10rpx; }
+.footer { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 20rpx; }
+.price { color: #ef4444; font-weight: bold; }
+.btn { background: #2563eb; color: #fff; padding: 10rpx 20rpx; border-radius: 10rpx; font-size: 20rpx; border: none; }
+.img-placeholder { width: 160rpx; height: 160rpx; border-radius: 15rpx; background: #e5e7eb; display: flex; align-items: center; justify-content: center; font-size: 60rpx; }

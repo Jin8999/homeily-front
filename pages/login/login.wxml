@@ -1,0 +1,10 @@
+<view class="container">
+  <view class="logo">🏠</view>
+  <view class="title">Homeily</view>
+  <view class="form">
+    <input class="input" placeholder="手机号" type="number" bindinput="onPhoneInput" maxlength="11"/>
+    <input class="input" placeholder="密码" password bindinput="onPasswordInput"/>
+    <button class="btn" bindtap="handleLogin">登录</button>
+    <button class="btn-secondary" bindtap="handleRegister">注册</button>
+  </view>
+</view>
